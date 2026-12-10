@@ -11,3 +11,7 @@ url: "https://github.com/BenFrohman/global-from-local-restart"
 repository-code: "https://github.com/BenFrohman/global-from-local-restart"
 license: Apache-2.0
 date-released: "2026-10-07"
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.23653002
+    description: 'Zenodo concept DOI (all versions): Global-from-Local Restart in Lean 4: Conditional Continuation Theorem Prohibiting Finite-Time Termination Under Uniform Ceiling Bounds'
